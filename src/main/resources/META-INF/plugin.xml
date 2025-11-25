@@ -1,7 +1,7 @@
 <idea-plugin>
     <id>com.llombardi.plugins.always-debug</id>
     <name>Always Debug</name>
-    <version>1.0.0</version>
+    <version>1.0.1</version>
     <vendor url="https://github.com/llombardi">Luis Lombardi</vendor>
     <description><![CDATA[
 A tiny plugin with a simple mission: block the Run button.<br><br>
