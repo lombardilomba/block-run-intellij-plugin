@@ -1,24 +1,24 @@
 <idea-plugin>
     <id>com.llombardi.plugins.always-debug</id>
     <name>Always Debug</name>
-    <version>1.0.1</version>
+    <version>1.0.2</version>
     <vendor url="https://github.com/llombardi">Luis Lombardi</vendor>
+
     <description><![CDATA[
 A tiny plugin with a simple mission: block the Run button.<br><br>
 Because, as everyone knows, <em>a real developer only uses Debug</em>.<br>
 (If you were planning to click Run… well, that’s adorable.)
 ]]></description>
-    <tags>
-        <tag>debug</tag>
-        <tag>run</tag>
-        <tag>productivity</tag>
-    </tags>
-    <icon>pluginIcon.svg</icon>
+
     <change-notes><![CDATA[
 Initial release: blocks Run buttons in JetBrains IDEs.
 ]]></change-notes>
+
     <depends>com.intellij.modules.platform</depends>
-    <extensions defaultExtensionNs="com.intellij">
-        <actionConfigurationCustomizer implementation="com.llombardi.plugins.alwaysdebug.BlockRunActionConfigurator"/>
-    </extensions>
+
+    <actions>
+        <action id="Run" class="com.llombardi.plugins.alwaysdebug.BlockRunAction" text="Run"/>
+        <action id="RunClass" class="com.llombardi.plugins.alwaysdebug.BlockRunAction" text="Run Class"/>
+        <action id="RunContext" class="com.llombardi.plugins.alwaysdebug.BlockRunAction" text="Run Context"/>
+    </actions>
 </idea-plugin>
